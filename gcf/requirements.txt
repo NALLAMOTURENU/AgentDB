@@ -1,0 +1,12 @@
+# Google Cloud Functions Requirements
+# These dependencies will be installed in the GCF runtime environment
+
+# Google Cloud Functions Framework
+functions-framework==3.*
+
+# Supabase client for database access
+supabase==2.*
+
+# Flask is included with functions-framework but explicit for clarity
+Flask==3.*
+

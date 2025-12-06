@@ -1,0 +1,21 @@
+# Core Frameworks
+langgraph
+langchain
+chainlit
+
+# LLM Integration (Multi-model setup)
+langchain-anthropic
+langchain-google-genai
+
+# Database & Tools
+supabase
+pydantic
+
+# Environment Management
+python-dotenv
+
+# Optional: Async support helpers (often useful with Chainlit)
+aiohttp
+
+# HTTP requests for GCF integration
+requests
