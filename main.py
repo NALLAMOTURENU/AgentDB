@@ -63,9 +63,9 @@ async def start():
     
     # Add action buttons for history management
     actions = [
-        cl.Action(name="view_history", payload="view", label="📜 View History", description="See conversation history"),
-        cl.Action(name="summarize_history", payload="summarize", label="📊 Summarize Chat", description="Get conversation summary"),
-        cl.Action(name="clear_history", payload="clear", label="🗑️ Clear History", description="Reset conversation")
+        cl.Action(name="view_history", payload={"action": "view"}, label="📜 View History", description="See conversation history"),
+        cl.Action(name="summarize_history", payload={"action": "summarize"}, label="📊 Summarize Chat", description="Get conversation summary"),
+        cl.Action(name="clear_history", payload={"action": "clear"}, label="🗑️ Clear History", description="Reset conversation")
     ]
     
     await cl.Message(
